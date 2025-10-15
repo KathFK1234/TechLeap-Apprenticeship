@@ -13,7 +13,7 @@ Explain or show code for:
 - Fetching and displaying the user’s name and email.
 - Handling the loading and error states.
 
-## Question 4(Back-end / Logic):
+## Question 4 (Back-end / Logic):
 A small store wants to calculate total sales from this dataset:
 ```
 [

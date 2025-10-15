@@ -1,0 +1,11 @@
+One cause of a page loading slowly can be too many HTTP requests on the website.
+This is because every file, images, CSS and JS, attached to the site triggers a separate request for rendering.
+I would fix this by leveraging browser caching to reduce repeat requests and reduce the time spent rendering a site that has been visited before.
+
+Another cause of a page loading slowly can be users fetching files directly from one server regardless of their geographical location.
+This would increase rather than reduce latency.
+I would fix this by utilizing a Content Delivery Network like AWS CloudFront to create edge locations to reduce latency.
+
+Another cause of a page loading slowly can be hosting in one server or servers that are not able to handle high traffic.
+This causes delays in responding to the server requests.
+I would fix this by utilizing scalable cloud solutions like AWS that also automatically balance the resources to handle traffic. 

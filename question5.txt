@@ -1,0 +1,5 @@
+1. The issue with the code is that the for loop goes over the range of number of items in the list instead of the list itself.
+
+2. The code will output a ValueError where the variable i is not in the list.
+
+3. To remove even numbers correctly, I would remove the range and len in the declaration of the for loop, and instead just use the list "numbers", like so: "for i in numbers:"

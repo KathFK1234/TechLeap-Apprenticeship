@@ -1,0 +1,10 @@
+To collaborate with Git, I would first ensure there is a repository created.
+I would then clone the repo using git clone <personal access token + repo URL>
+To ensure I work on my assigned task for the project, I would create a branch using git checkout -b feature/myBranchName.
+Once I have made my changes, I would add and commit the changes using one line: "git add .; git commit -m 'Clear and descriptive message on updates made'"
+I would then push to the remote repo for review using git push origin feature/myBranchName.
+Finally, I would open a pull request (PR) for my fellow collabrators to review the code before merging with the main branche.
+
+A challenge I have faced is a merge conflict, where the same file was edited by me and a partner in a project.
+To resolve it, I reviewed the error message and run git status to identify what file(s) were bringing the error.
+Afterwards, I manually edited the affected file(s) then staged and committed the changes once completed.
